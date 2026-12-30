@@ -247,7 +247,7 @@ h1 span{
 .step-card h3{font-size:14px;margin-bottom:6px}
 .step-card p{font-size:11.5px;color:var(--mt);line-height:1.8}
 
-.categories{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(8px,1.2vw,12px)}
+.categories{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(8px,1.2vw,12px)}
 .category{
   background:var(--sf);border:1px solid var(--ln);border-radius:18px;
   padding:clamp(12px,1.8vw,18px) 8px;text-align:center;
@@ -562,7 +562,7 @@ footer a:hover{color:var(--wn)}
       <div class="hero-copy">
         <div class="eyebrow"><i class="fas fa-certificate"></i> تولید تازه، ارسال با زنجیره سرد</div>
         <h1>طعم خوب زندگی<br>با <span>Mozhde FOOD</span></h1>
-        <p>مجموعه‌ای از محصولات پروتئینی باکیفیت شامل سوسیس، کالباس، همبرگر، ناگت و استیک؛ با نمای سه‌بعدی تعاملی و ثبت سفارش سریع و مستقیم از طریق ایتا.</p>
+        <p>مجموعه‌ای از محصولات پروتئینی باکیفیت شامل سوسیس، کالباس، همبرگر و ناگت؛ با نمای سه‌بعدی تعاملی و ثبت سفارش سریع و مستقیم از طریق ایتا.</p>
         <div class="hero-actions">
           <a class="primary-btn" href="#products"><i class="fas fa-store"></i> مشاهده و خرید محصولات</a>
           <a class="outline-btn" href="#how-to-buy"><i class="fas fa-circle-question"></i> طریقه خرید</a>
@@ -602,7 +602,6 @@ footer a:hover{color:var(--wn)}
       <button class="category" data-category="کالباس و ژامبون"><span class="emoji"><i class="fas fa-bacon"></i></span><b>کالباس و ژامبون</b></button>
       <button class="category" data-category="همبرگر"><span class="emoji"><i class="fas fa-hamburger"></i></span><b>همبرگر</b></button>
       <button class="category" data-category="ناگت"><span class="emoji"><i class="fas fa-drumstick-bite"></i></span><b>ناگت</b></button>
-      <button class="category" data-category="استیک"><span class="emoji"><i class="fas fa-utensils"></i></span><b>استیک</b></button>
     </div>
   </section>
 
@@ -786,12 +785,8 @@ const products=[
   {id:10,name:"کالباس خشک",category:"کالباس و ژامبون",price:265000,stock:9,unit:"۴۰۰ گرم",desc:"کالباس خشک ممتاز",tag:"",img:"10.png",meat:78,fat:10,other:12,protein:18,cal:240,composition:["گوشت گوساله ۷۸٪","چربی ۱۰٪","ادویه خشک","نمک"],store:"۰ تا ۴ درجه",prod:"۱۴۰۵/۰۹/۱۱",exp:"۱۴۰۵/۱۲/۰۹"},
   {id:11,name:"همبرگر کلاسیک",category:"همبرگر",price:225000,stock:15,unit:"۴ عددی",desc:"همبرگر کلاسیک",tag:"",img:"11.png",meat:73,fat:15,other:12,protein:16,cal:300,composition:["گوشت گوساله ۷۳٪","چربی ۱۵٪","ادویه","پیاز"],store:"۰ تا ۴ درجه",prod:"۱۴۰۵/۰۹/۱۳",exp:"۱۴۰۵/۱۲/۱۱"},
   {id:12,name:"ناگت مرغ تند",category:"ناگت",price:195000,stock:11,unit:"۵۰۰ گرم",desc:"ناگت مرغ با طعم تند",tag:"تند",img:"12.png",meat:62,fat:13,other:25,protein:14,cal:275,composition:["گوشت مرغ ۶۲٪","سوخاری تند","چربی ۱۳٪","فلفل قرمز"],store:"۰ تا ۴ درجه",prod:"۱۴۰۵/۰۹/۱۷",exp:"۱۴۰۵/۱۲/۱۵"},
-  {id:13,name:"استیک گوشت گوساله",category:"استیک",price:420000,stock:4,unit:"۴۰۰ گرم",desc:"برش ویژه گوشت گوساله",tag:"ویژه",img:"13.png",meat:95,fat:4,other:1,protein:24,cal:210,composition:["گوشت گوساله ۹۵٪","چربی ۴٪","ادویه","نمک"],store:"۰ تا ۴ درجه",prod:"۱۴۰۵/۰۹/۲۱",exp:"۱۴۰۵/۱۲/۱۹"},
-  {id:14,name:"استیک مرغ",category:"استیک",price:275000,stock:7,unit:"۴۰۰ گرم",desc:"فیله مرغ تازه",tag:"",img:"14.png",meat:92,fat:4,other:4,protein:22,cal:170,composition:["فیله مرغ ۹۲٪","چربی ۴٪","ادویه","نمک"],store:"۰ تا ۴ درجه",prod:"۱۴۰۵/۰۹/۲۲",exp:"۱۴۰۵/۱۲/۲۰"},
   {id:15,name:"سوسیس پپرونی",category:"سوسیس",price:235000,stock:13,unit:"۵۰۰ گرم",desc:"سوسیس پپرونی تند",tag:"",img:"15.png",meat:76,fat:17,other:7,protein:16,cal:300,composition:["گوشت گوساله ۷۶٪","چربی ۱۷٪","فلفل قرمز","ادویه دودی"],store:"۰ تا ۴ درجه",prod:"۱۴۰۵/۰۹/۰۹",exp:"۱۴۰۵/۱۲/۰۷"},
-  {id:16,name:"ژامبون مرغ",category:"کالباس و ژامبون",price:215000,stock:16,unit:"۵۰۰ گرم",desc:"ژامبون مرغ تازه",tag:"",img:"16.png",meat:85,fat:6,other:9,protein:18,cal:180,composition:["گوشت مرغ ۸۵٪","چربی ۶٪","ادویه","نمک"],store:"۰ تا ۴ درجه",prod:"۱۴۰۵/۰۹/۰۷",exp:"۱۴۰۵/۱۲/۰۵"},
-  {id:17,name:"استیک تی‌بون",category:"استیک",price:520000,stock:3,unit:"۴۵۰ گرم",desc:"استیک ممتاز تی‌بون",tag:"لاکچری",img:"17.png",meat:94,fat:5,other:1,protein:25,cal:230,composition:["گوشت گوساله ۹۴٪","چربی ۵٪","ادویه ویژه"],store:"۰ تا ۴ درجه",prod:"۱۴۰۵/۰۹/۲۳",exp:"۱۴۰۵/۱۲/۲۱"},
-  {id:18,name:"استیک ریب‌آی",category:"استیک",price:480000,stock:2,unit:"۴۰۰ گرم",desc:"ریب‌آی درجه یک",tag:"ویژه",img:"18.png",meat:90,fat:8,other:2,protein:23,cal:250,composition:["گوشت گوساله ۹۰٪","چربی ۸٪","ادویه"],store:"۰ تا ۴ درجه",prod:"۱۴۰۵/۰۹/۲۴",exp:"۱۴۰۵/۱۲/۲۲"}
+  {id:16,name:"ژامبون مرغ",category:"کالباس و ژامبون",price:215000,stock:16,unit:"۵۰۰ گرم",desc:"ژامبون مرغ تازه",tag:"",img:"16.png",meat:85,fat:6,other:9,protein:18,cal:180,composition:["گوشت مرغ ۸۵٪","چربی ۶٪","ادویه","نمک"],store:"۰ تا ۴ درجه",prod:"۱۴۰۵/۰۹/۰۷",exp:"۱۴۰۵/۱۲/۰۵"}
 ];
 
 let cart={}, selectedCategory="همه", sortMode="default", lastOrderText="";
@@ -941,7 +936,6 @@ const texPatty=()=>makeTex((ctx,s)=>{ctx.fillStyle="#5b2a1e";ctx.fillRect(0,0,s,
 const texBun=()=>makeTex((ctx,s)=>{ctx.fillStyle="#e2ac68";ctx.fillRect(0,0,s,s);for(let i=0;i<45;i++){ctx.fillStyle="#fff3d6";ctx.beginPath();ctx.ellipse(Math.random()*s,Math.random()*s,4,2,Math.random()*3,0,Math.PI*2);ctx.fill()}});
 const texBacon=()=>makeTex((ctx,s)=>{ctx.fillStyle="#b05244";ctx.fillRect(0,0,s,s);ctx.strokeStyle="rgba(255,236,215,.85)";ctx.lineWidth=14;for(let i=0;i<6;i++){ctx.beginPath();for(let x=0;x<=s;x+=10){ctx.lineTo(x,(i+0.5)*s/6+Math.sin(x/25+i)*8)}ctx.stroke()}});
 const texNugget=()=>makeTex((ctx,s)=>{ctx.fillStyle="#d08f3d";ctx.fillRect(0,0,s,s);for(let i=0;i<260;i++){ctx.fillStyle=`rgba(245,195,110,${0.35+Math.random()*0.4})`;ctx.beginPath();ctx.arc(Math.random()*s,Math.random()*s,1+Math.random()*4,0,Math.PI*2);ctx.fill()}});
-const texSteak=()=>makeTex((ctx,s)=>{ctx.fillStyle="#6e2820";ctx.fillRect(0,0,s,s);ctx.strokeStyle="rgba(245,215,190,.55)";ctx.lineWidth=2.5;for(let i=0;i<10;i++){ctx.beginPath();let x=Math.random()*s,y=Math.random()*s;ctx.moveTo(x,y);for(let k=0;k<6;k++){x+=(Math.random()-0.5)*60;y+=(Math.random()-0.5)*60;ctx.lineTo(x,y)}ctx.stroke()}});
 
 function buildProductObject(product){
   const g=new THREE.Group(), cat=product.category||"";
@@ -967,11 +961,6 @@ function buildProductObject(product){
   }else if(cat.includes("ناگت")){
     const m=new THREE.MeshStandardMaterial({map:texNugget(),roughness:.85});
     [[-1.4,0.2,0.3],[0,0.4,-0.3],[1.3,0.1,0.4],[0.2,0.9,0.2]].forEach(([x,y,z])=>{const n=new THREE.Mesh(new THREE.IcosahedronGeometry(0.7,1),m);n.scale.set(1.1,0.65,0.95);n.position.set(x,y,z);g.add(n)});
-  }else if(cat.includes("استیک")){
-    const m=new THREE.MeshStandardMaterial({map:texSteak(),roughness:.55});
-    const fat=new THREE.MeshStandardMaterial({color:0xf6ead6,roughness:.45});
-    const st=new THREE.Mesh(new THREE.CylinderGeometry(1.5,1.45,0.58,36),m);st.scale.set(1.25,1,0.85);g.add(st);
-    const rim=new THREE.Mesh(new THREE.TorusGeometry(1.48,0.11,10,36),fat);rim.rotation.x=Math.PI/2;rim.scale.set(1.25,0.85,1);rim.position.y=0.06;g.add(rim);
   }
   g.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});
   return g;
