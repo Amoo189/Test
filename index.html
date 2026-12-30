@@ -62,6 +62,13 @@ a{color:inherit;text-decoration:none}
 ::-webkit-scrollbar-track{background:var(--el)}
 ::-webkit-scrollbar-thumb{background:linear-gradient(var(--wn),var(--gd));border-radius:10px}
 
+/* PRELOADER-START */
+#videoPreloader{position:fixed;inset:0;z-index:9999;background:#07090e;display:flex;align-items:center;justify-content:center;transition:opacity .55s ease,visibility .55s ease}
+#videoPreloader.hide{opacity:0;visibility:hidden;pointer-events:none}
+#videoPreloader video{width:min(92vw,760px);max-height:85vh;object-fit:contain;border-radius:18px}
+#skipPreloader{position:fixed;bottom:24px;left:24px;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(8px);padding:9px 16px;border-radius:12px;font-size:12px;cursor:pointer}
+/* PRELOADER-END */
+
 .topbar{
   background:linear-gradient(90deg,#2c1419,#4a1c26,#2c1419);
   color:#fdf4e7;
@@ -511,6 +518,13 @@ footer a:hover{color:var(--wn)}
 </style>
 </head>
 <body>
+<!-- PRELOADER-START -->
+<div id="videoPreloader" aria-hidden="true">
+  <video id="preloaderVideo" src="video_1.mp4" autoplay muted playsinline preload="auto"></video>
+  <button id="skipPreloader" type="button">رد شدن</button>
+</div>
+<!-- PRELOADER-END -->
+
 <div class="bg-grid"></div>
 <div class="topbar"><i class="fas fa-star"></i> تازه‌ترین محصولات پروتئینی با ارسال مستقیم و ثبت سفارش آنی در تلگرام <i class="fas fa-star"></i></div>
 
@@ -737,7 +751,7 @@ footer a:hover{color:var(--wn)}
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
-const TELEGRAM_ID = "YOUR_TELEGRAM_ID";
+const TELEGRAM_ID = "MLDA_sh";
 
 const $=id=>document.getElementById(id);
 const fa=n=>new Intl.NumberFormat("fa-IR").format(n);
@@ -1120,6 +1134,26 @@ renderShowcase();
 buildProductsDOM();
 applyFilter();
 renderCart();
+
+/* PRELOADER-START */
+(function(){
+  const box=document.getElementById("videoPreloader");
+  const vid=document.getElementById("preloaderVideo");
+  const skip=document.getElementById("skipPreloader");
+  if(!box||!vid)return;
+  let done=false;
+  const closePreloader=()=>{
+    if(done)return;done=true;
+    box.classList.add("hide");
+    setTimeout(()=>box.remove(),600);
+  };
+  vid.addEventListener("ended",closePreloader,{once:true});
+  vid.addEventListener("error",closePreloader,{once:true});
+  if(skip)skip.addEventListener("click",closePreloader,{once:true});
+  vid.play().catch(()=>{});
+  setTimeout(closePreloader,9500);
+})();
+/* PRELOADER-END */
 </script>
 </body>
 </html>
